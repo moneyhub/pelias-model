@@ -1,6 +1,6 @@
 {
   "name": "@mft/pelias-model",
-  "version": "10.1.0-mft",
+  "version": "10.1.1-mft",
   "author": "pelias",
   "description": "Pelias data models",
   "homepage": "https://github.com/pelias/model",
@@ -29,7 +29,7 @@
   },
   "dependencies": {
     "lodash": "^4.6.1",
-    "pelias-config": "^6.0.0",
+    "pelias-config": "^7.0.0",
     "through2": "^3.0.0"
   },
   "devDependencies": {
